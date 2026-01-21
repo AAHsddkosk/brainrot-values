@@ -947,6 +947,138 @@ const brainrots = [
       downgrade: false,
       normal: true
     }
+  },
+  {
+    name: "Quesadilla Crocodila",
+    value: 350,
+    rarity: "Taco Lucky Block",
+    demand: "Not bad",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Horegini Boom",
+    value: 450,
+    rarity: "Secret",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Santa Hotspot",
+    value: 400,
+    rarity: "Festival Lucky Block",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Santa Hotspot",
+    value: 400,
+    rarity: "Festival Lucky Block",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "25",
+    value: 150,
+    rarity: "Calender Reward",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Pirulitoita Bicicleteira",
+    value: 250,
+    rarity: "Brainrot Trader",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Pot Hotspot",
+    value: 400,
+    rarity: "Secret Lucky Block",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "To to to Sahur",
+    value: 120,
+    rarity: "Secret",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "Telemorte",
+    value: 100,
+    rarity: "Spooky Lucky Block",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "La Sahur Combinasion",
+    value: 125,
+    rarity: "Craft Machine",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
+  },
+  {
+    name: "List List List Sahur",
+    value: 70,
+    rarity: "Winter Hour",
+    demand: "Not Bad",
+    trade: {
+      overpaid: false,
+      downgrade: true,
+      normal: true
+    }
+  },
+  {
+    name: "La Sahur Combinasion",
+    value: 125,
+    rarity: "Craft Machine",
+    demand: "Good",
+    trade: {
+      overpaid: false,
+      downgrade: false,
+      normal: true
+    }
   }
 ];
 const cardsDiv = document.getElementById("cards");
